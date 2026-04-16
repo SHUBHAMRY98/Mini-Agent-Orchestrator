@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Agent Orchestrator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Mini Agent Orchestrator</h1>
+      <p>Enter a natural language request to process tasks.</p>
+    </header>
+
+    <main>
+      <form id="request-form">
+        <label for="message">Request</label>
+        <textarea id="message" placeholder="Cancel order #9921 and email me at user@example.com"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+
+      <section>
+        <h2>Response</h2>
+        <pre id="response">No response yet.</pre>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
